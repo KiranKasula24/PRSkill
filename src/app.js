@@ -52,15 +52,15 @@ app.get('/health', (req, res) => {
 });
 
 // API Routes (to be imported later)
-// import authRoutes from './routes/auth.routes.js';
-// import userRoutes from './routes/user.routes.js';
-// import progressRoutes from './routes/progress.routes.js';
-// import adminRoutes from './routes/admin.routes.js';
-//
-// app.use('/api/auth', authRoutes);
-// app.use('/api/users', userRoutes);
-// app.use('/api/progress', progressRoutes);
-// app.use('/api/admin', adminRoutes);
+import authRoutes from './routes/auth.routes.js';
+import userRoutes from './routes/user.routes.js';
+import progressRoutes from './routes/progress.routes.js';
+import adminRoutes from './routes/admin.routes.js';
+
+app.use('/api/auth', authRoutes);
+app.use('/api/users', userRoutes);
+app.use('/api/progress', progressRoutes);
+app.use('/api/admin', adminRoutes);
 
 // ============ ERROR HANDLING ============
 

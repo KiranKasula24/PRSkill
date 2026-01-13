@@ -41,8 +41,7 @@ const dailyAssignmentSchema = new Schema(
   }
 );
 
-// Index for faster date lookups
-dailyAssignmentSchema.index({ date: 1 });
+
 
 // Static method to get or create assignment for a date
 dailyAssignmentSchema.statics.getOrCreateForDate = async function (

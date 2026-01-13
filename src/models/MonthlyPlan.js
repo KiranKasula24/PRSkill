@@ -1,6 +1,6 @@
-const mongoose = require('mongoose');
+import { Schema, model } from 'mongoose';
 
-const monthlyPlanSchema = new mongoose.Schema(
+const monthlyPlanSchema = new Schema(
   {
     year: {
       type: Number,
@@ -35,7 +35,7 @@ const monthlyPlanSchema = new mongoose.Schema(
       },
     },
     createdBy: {
-      type: mongoose.Schema.Types.ObjectId,
+      type: Schema.Types.ObjectId,
       ref: 'User',
       required: true,
     },
@@ -77,4 +77,4 @@ monthlyPlanSchema.statics.getTasksForDay = async function (year, month, day) {
   };
 };
 
-module.exports = mongoose.model('MonthlyPlan', monthlyPlanSchema);
+export default model('MonthlyPlan', monthlyPlanSchema);

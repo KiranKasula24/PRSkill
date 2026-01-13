@@ -1,4 +1,4 @@
-const mongoose = require('mongoose');
+import mongoose from 'mongoose';
 
 const groupSchema = new mongoose.Schema(
   {
@@ -40,4 +40,4 @@ groupSchema.methods.addMember = async function (userId) {
   return this;
 };
 
-module.exports = mongoose.model('Group', groupSchema);
+export default mongoose.model('Group', groupSchema);

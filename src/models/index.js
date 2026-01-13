@@ -1,10 +1,10 @@
-const User = require('./User');
-const Group = require('./Group');
-const MonthlyPlan = require('./MonthlyPlan');
-const DailyAssignment = require('./DailyAssignment');
-const UserDailyProgress = require('./UserDailyProgress');
+import User from './User.js';
+import Group from './Group.js';
+import MonthlyPlan from './MonthlyPlan.js';
+import DailyAssignment from './DailyAssignment.js';
+import UserDailyProgress from './UserDailyProgress.js';
 
-module.exports = {
+export default {
   User,
   Group,
   MonthlyPlan,

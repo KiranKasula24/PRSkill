@@ -1,9 +1,9 @@
-const mongoose = require('mongoose');
+import { Schema, model } from 'mongoose';
 
-const userDailyProgressSchema = new mongoose.Schema(
+const userDailyProgressSchema = new Schema(
   {
     userId: {
-      type: mongoose.Schema.Types.ObjectId,
+      type: Schema.Types.ObjectId,
       ref: 'User',
       required: true,
     },
@@ -111,4 +111,4 @@ userDailyProgressSchema.statics.getUserHistory = async function (
   }).sort({ date: 1 });
 };
 
-module.exports = mongoose.model('UserDailyProgress', userDailyProgressSchema);
+export default model('UserDailyProgress', userDailyProgressSchema);

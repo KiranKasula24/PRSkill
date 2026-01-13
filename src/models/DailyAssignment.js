@@ -1,6 +1,6 @@
-const mongoose = require('mongoose');
+import { Schema, model } from 'mongoose';
 
-const dailyAssignmentSchema = new mongoose.Schema(
+const dailyAssignmentSchema = new Schema(
   {
     date: {
       type: Date,
@@ -77,4 +77,4 @@ dailyAssignmentSchema.methods.freeze = async function () {
   return this;
 };
 
-module.exports = mongoose.model('DailyAssignment', dailyAssignmentSchema);
+export default model('DailyAssignment', dailyAssignmentSchema);
